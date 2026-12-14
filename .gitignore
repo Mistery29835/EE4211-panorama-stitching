@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# generated outputs (images). results.csv / json stay tracked.
+results/*.jpg
+results/*.png
+results/*_stitch*.jpg
+results/*_match*.jpg
+results/*_noRANSAC.jpg
+results/*_nearest.jpg
+results/*_translation.jpg
+out/
+preview/
+
+# data (see data/README.md)
+data/**
+!data/README.md
+!data/public/*.md
+
+# local docs
+*.docx
+*.pdf
